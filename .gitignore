@@ -1,0 +1,25 @@
+# Large data & cached objects (don't commit single-cell matrices)
+*.rds
+*.csv
+*.h5
+*.h5ad
+*.mtx
+data/
+data_4_young/
+
+# R session / project cruft
+.Rproj.user/
+.Rhistory
+.RData
+.Ruserdata
+*.Rproj
+
+# shinyapps.io deploy artifacts
+rsconnect/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# allow figures to be tracked even though we ignore other things in subfolders
+!figures/.gitkeep
